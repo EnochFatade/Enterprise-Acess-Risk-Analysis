@@ -1,0 +1,17 @@
+,username,department,role,system,privilege_level,can_approve,can_create,last_login_days,failed_logins,terminated_flag
+1,jsmith,Finance,Analyst,ERP,Medium,No,Yes,3,1,No
+2,adavis,Finance,Manager,ERP,High,Yes,Yes,1,0,No
+3,tlee,IT,Admin,IAM,High,Yes,Yes,0,2,No
+4,mgreen,HR,Specialist,HRIS,Medium,No,Yes,12,4,No
+5,rcole,Finance,Clerk,ERP,Low,No,No,45,0,No
+6,bwhite,Ops,Supervisor,WMS,High,Yes,Yes,2,5,No
+7,pturner,IT,Former Admin,IAM,High,Yes,Yes,0,0,Yes
+8,kallen,Accounting,Lead,GL,High,Yes,Yes,1,0,No
+9,rking,Sales,Rep,CRM,Low,No,No,7,0,No
+10,cfox,Finance,Temp,ERP,Medium,Yes,Yes,5,3,No
+11,nhayes,IT,Support,ServiceDesk,Medium,No,Yes,0,6,No
+12,slane,Accounting,Analyst,GL,Medium,No,Yes,18,0,No
+13,kmorris,Ops,Coordinator,WMS,Medium,No,Yes,9,2,No
+14,dwright,Finance,Controller,ERP,High,Yes,Yes,0,1,No
+15,aperez,HR,Manager,HRIS,High,Yes,Yes,2,0,No
+},,,,,,,,,,
