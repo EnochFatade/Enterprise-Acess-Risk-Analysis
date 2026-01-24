@@ -112,7 +112,7 @@ enterprise-access-risk-analysis/
 
 Overview of total high‑risk users, SoD violations, terminated privileged accounts, and failed login risks.
 
-![Audit Summary Metrics](screenshots/audit_summary_metrics.png)
+![Audit Summary Metrics]
 
 ---
 
@@ -120,7 +120,7 @@ Overview of total high‑risk users, SoD violations, terminated privileged accou
 
 Users classified as **High Risk** based on privilege severity, system criticality, and control violations.
 
-![High Risk Users](screenshots/high_risk_users.png)
+![High Risk Users]
 
 ---
 
@@ -128,7 +128,7 @@ Users classified as **High Risk** based on privilege severity, system criticalit
 
 Scoring logic and tier classification applied across privilege, system, behavior, and control factors.
 
-![Scoring Model](screenshots/scoring_model.png)
+![Scoring Model]
 
 ---
 
@@ -136,7 +136,7 @@ Scoring logic and tier classification applied across privilege, system, behavior
 
 Users with conflicting create‑and‑approve permissions representing major internal control violations.
 
-![SoD Violations](screenshots/sod_violations.png)
+![SoD Violations]
 
 ---
 
@@ -144,7 +144,7 @@ Users with conflicting create‑and‑approve permissions representing major int
 
 Former users retaining high‑privilege access — a critical access governance failure.
 
-![Privileged Accounts](screenshots/privileged_accounts.png)
+![Privileged Accounts]
 
 ---
 
@@ -152,7 +152,7 @@ Former users retaining high‑privilege access — a critical access governance 
 
 Users exhibiting repeated failed login attempts and abnormal activity patterns.
 
-![Failed Login Risk](screenshots/failed_log_risk.png)
+![Failed Login Risk]
 
 ---
 
